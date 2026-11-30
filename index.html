@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Portfólio de DevVedova, desenvolvedor Front-end. Conheça meus projetos e habilidades."
+    />
+
+    <title>Gabriel Vedova | Desenvolvedor Front-end</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header" id="header">
+      <nav class="navbar container">
+        <a href="#inicio" class="logo"> Gabriel Vedova </a>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#inicio" class="nav-link active">Início</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+          <li><a href="#projetos" class="nav-link">Projetos</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Alternar tema"
+          >
+            <i class="fa-regular fa-moon"></i>
+          </button>
+
+          <a href="#contato" class="btn btn-primary nav-contact">
+            Vamos conversar
+          </a>
+
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero section" id="inicio">
+        <div class="container hero-content">
+          <div class="hero-text reveal">
+            <span class="hero-tag">
+              <span class="status-dot"></span>
+              Disponível para oportunidades
+            </span>
+
+            <p class="hero-greeting">Olá, eu sou</p>
+
+            <h1>Gabriel Vedova</h1>
+
+            <h2>Desenvolvedor <span>Front-end</span></h2>
+
+            <p class="hero-description">
+              Transformo ideias em experiências digitais, desenvolvendo
+              interfaces modernas, intuitivas e responsivas para a web.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projetos" class="btn btn-primary">
+                Conheça meus projetos
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+
+              <a href="#sobre" class="btn btn-outline"> Sobre mim </a>
+            </div>
+
+            <div class="hero-social">
+              <span>Me encontre em:</span>
+
+              <a
+                href="https://github.com/gabrielvedova"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/gabrielvedova"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="code-window">
+              <div class="window-header">
+                <div class="window-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <p>developer.js</p>
+              </div>
+
+              <div class="code-content">
+                <p><span class="code-purple">const</span> developer = {</p>
+
+                <p class="indent">
+                  name: <span class="code-green">'Gabriel Vedova'</span>,
+                </p>
+
+                <p class="indent">
+                  role: <span class="code-green">'Front-end Developer'</span>,
+                </p>
+
+                <p class="indent">
+                  passion:
+                  <span class="code-green">'Creating experiences'</span>,
+                </p>
+
+                <p class="indent">skills: [</p>
+
+                <p class="indent-2">
+                  <span class="code-yellow">'HTML'</span>,
+                  <span class="code-yellow">'CSS'</span>,
+                </p>
+
+                <p class="indent-2">
+                  <span class="code-yellow">'JavaScript'</span>
+                </p>
+
+                <p class="indent">]</p>
+
+                <p>};</p>
+
+                <br />
+
+                <p>
+                  <span class="code-purple">console</span>.
+                  <span class="code-blue">log</span>(developer);
+                </p>
+
+                <span class="cursor"></span>
+              </div>
+            </div>
+
+            <div class="floating-card card-top">
+              <i class="fa-solid fa-code"></i>
+              <span>Clean Code</span>
+            </div>
+
+            <div class="floating-card card-bottom">
+              <i class="fa-solid fa-laptop-code"></i>
+              <span>Responsive Design</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#sobre" class="scroll-indicator">
+          <span>Role para explorar</span>
+          <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </section>
+
+      <!-- SOBRE -->
+      <section class="about section" id="sobre">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">CONHEÇA UM POUCO</span>
+            <h2>Sobre <span>mim</span></h2>
+            <p>Um pouco sobre minha trajetória e paixão pela tecnologia.</p>
+          </div>
+
+          <div class="about-content">
+            <div class="about-image reveal">
+              <div class="about-image">
+                <img
+                  src="assets/foto-profissional.jpeg"
+                  alt="Foto de apresentação"
+                />
+              </div>
+            </div>
+
+            <div class="about-text reveal">
+              <h3>Desenvolvendo ideias, criando possibilidades.</h3>
+
+              <p>
+                Olá! Sou Gabriel Vedova, desenvolvedor Front-end interessado na
+                criação de sites e interfaces digitais que unem estética,
+                funcionalidade e uma boa experiência para o usuário.
+              </p>
+
+              <p>
+                Formado em Análise e Desenvolvimento de Sistemas pela ETE Porto
+                Digital, gosto de transformar conceitos em projetos reais,
+                explorar novas tecnologias e aprimorar constantemente minhas
+                habilidades em desenvolvimento web.
+              </p>
+
+              <p>
+                Meu objetivo é continuar evoluindo como desenvolvedor e
+                contribuir para a criação de soluções digitais de qualidade.
+              </p>
+
+              <a href="#contato" class="btn btn-primary">
+                Entre em contato
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HABILIDADES -->
+      <section class="skills section" id="habilidades">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">MINHAS COMPETÊNCIAS</span>
+            <h2>O que eu <span>desenvolvo</span></h2>
+            <p>
+              Soluções digitais que unem design, funcionalidade e tecnologia.
+            </p>
+          </div>
+
+          <!-- DESENVOLVIMENTO WEB -->
+          <div class="development-card reveal">
+            <div class="development-icon">
+              <i class="fa-solid fa-code"></i>
+            </div>
+
+            <h3>Desenvolvimento Web</h3>
+
+            <p>
+              Desenvolvo websites modernos, responsivos e funcionais, desde
+              landing pages até sites institucionais e comerciais. Meu objetivo
+              é criar experiências digitais que combinem design, usabilidade e
+              desempenho, atendendo às necessidades de cada projeto.
+            </p>
+          </div>
+
+          <!-- TECNOLOGIAS -->
+          <div class="technologies reveal">
+            <div class="technologies-heading">
+              <span class="section-label">MINHAS FERRAMENTAS</span>
+              <h3>Tecnologias que <span>utilizo</span></h3>
+              <p>
+                Ferramentas que fazem parte do meu processo de desenvolvimento.
+              </p>
+            </div>
+
+            <div class="technologies-grid">
+              <div class="technology-card">
+                <i class="fa-brands fa-html5 html-icon"></i>
+                <span>HTML5</span>
+              </div>
+
+              <div class="technology-card">
+                <i class="fa-brands fa-css3-alt css-icon"></i>
+                <span>CSS3</span>
+              </div>
+
+              <div class="technology-card">
+                <i class="fa-brands fa-js js-icon"></i>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="technology-card">
+                <i class="fa-brands fa-git-alt git-icon"></i>
+                <span>Git</span>
+              </div>
+
+              <div class="technology-card">
+                <i class="fa-brands fa-github github-icon"></i>
+                <span>GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJETOS -->
+      <section class="projects section" id="projetos">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label">MEU TRABALHO</span>
+            <h2>Projetos em <span>destaque</span></h2>
+            <p>
+              Alguns dos projetos que desenvolvi para colocar minhas habilidades
+              em prática.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=900"
+                  alt="Cachorro em ambiente de petshop"
+                />
+                <span class="project-category">Petshop</span>
+              </div>
+
+              <div class="project-info">
+                <h3>PetLove</h3>
+                <p>
+                  Landing page para petshop, com apresentação de serviços e
+                  contato.
+                </p>
+
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener noreferrer">
+                    Ver projeto
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=900"
+                  alt="Interior de uma barbearia"
+                />
+                <span class="project-category">Barbearia</span>
+              </div>
+
+              <div class="project-info">
+                <h3>The Kings Barber</h3>
+                <p>
+                  Site institucional para barbearia com serviços, galeria e
+                  contato.
+                </p>
+
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener noreferrer">
+                    Ver projeto
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Equipamentos de tatuagem"
+                />
+                <span class="project-category">Estúdio de tatuagem</span>
+              </div>
+
+              <div class="project-info">
+                <h3>Tattoo Tatu</h3>
+                <p>
+                  Landing page minimalista para estúdio de tatuagem com galeria.
+                </p>
+
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener noreferrer">
+                    Ver projeto
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900"
+                  alt="Hambúrguer artesanal"
+                />
+                <span class="project-category">Hamburgueria</span>
+              </div>
+
+              <div class="project-info">
+                <h3>Burguer House</h3>
+                <p>
+                  Site para hamburgueria com cardápio, galeria e pedidos pelo
+                  WhatsApp.
+                </p>
+
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener noreferrer">
+                    Ver projeto
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900"
+                  alt="Academia e equipamentos de musculação"
+                />
+                <span class="project-category">Academia</span>
+              </div>
+
+              <div class="project-info">
+                <h3>IronFit</h3>
+                <p>
+                  Landing page esportiva com modalidades, planos e agendamento.
+                </p>
+
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener noreferrer">
+                    Ver projeto
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=900"
+                  alt="Consultório odontológico"
+                />
+                <span class="project-category">Odontologia</span>
+              </div>
+
+              <div class="project-info">
+                <h3>OdontoCare</h3>
+                <p>
+                  Site institucional para clínica odontológica com tratamentos e
+                  agendamento.
+                </p>
+
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener noreferrer">
+                    Ver projeto
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section class="contact section" id="contato">
+        <div class="container">
+          <div class="contact-content reveal">
+            <span class="section-label">VAMOS CONVERSAR?</span>
+
+            <h2>
+              Tem um projeto em mente?
+              <span>Vamos construí-lo juntos.</span>
+            </h2>
+
+            <p>
+              Estou aberto a oportunidades, projetos e novas conexões. Entre em
+              contato comigo!
+            </p>
+
+            <a href="mailto:seuemail@exemplo.com" class="btn btn-primary">
+              Enviar um e-mail
+              <i class="fa-solid fa-paper-plane"></i>
+            </a>
+
+            <div class="contact-social">
+              <a
+                href="https://github.com/gabrielvedova"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/gabrielvedova"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+
+              <a
+                href="https://wa.me/5581991137232"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <a href="#inicio" class="logo"> Gabriel Vedova </a>
+
+        <p>
+          Desenvolvido por Gabriel Vedova ©
+          <span id="current-year"></span> Todos os direitos reservados.
+        </p>
+
+        <a href="#inicio" class="back-to-top" aria-label="Voltar ao topo">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
